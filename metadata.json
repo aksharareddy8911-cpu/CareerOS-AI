@@ -1,0 +1,8 @@
+{
+  "name": "CareerOS",
+  "description": "Student career workspace connecting discovery, roadmaps, upskilling, projects, opportunities, identity, jobs, and AI guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
